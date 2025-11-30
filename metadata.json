@@ -1,0 +1,7 @@
+{
+  "name": "Zaban Saz - Learn Italian",
+  "description": "A comprehensive AI-powered language learning app for Urdu speakers to learn Italian.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
